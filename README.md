@@ -12,5 +12,4 @@
 
 <a href="https://github.com/qursry/homelab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-homelab-dark.svg"><img src="assets/project-homelab-light.svg" width="49%" alt="homelab"></picture></a>
 
-
 </div>
