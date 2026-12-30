@@ -12,6 +12,5 @@
 
 <a href="https://github.com/qursry/homelab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-homelab-dark.svg"><img src="assets/project-homelab-light.svg" width="49%" alt="homelab"></picture></a>
 
-<a href="https://metawka.github.io/expressive-profile/?from=qursry"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
 
 </div>
