@@ -21,7 +21,7 @@
     "buttons"
   ],
   "hero": {
-    "greeting": "Hi, I'm",
+    "greeting": "hii, i'm",
     "name": "ary",
     "subtitle": "learning new things..",
     "typing": true,
@@ -29,16 +29,16 @@
     "chips": [
       {
         "icon": "location_on",
-        "label": "Toronto"
+        "label": "toronto"
       }
     ]
   },
   "about": {
-    "title": "About me",
+    "title": "about me",
     "items": [
       {
         "icon": "person",
-        "label": "I'm 19!!"
+        "label": "i'm 19!!"
       },
       {
         "icon": "school",
@@ -47,26 +47,26 @@
     ]
   },
   "stack": {
-    "title": "Skills",
+    "title": "skills",
     "groups": [
       {
         "title": "",
         "items": [
           {
             "icon": "brand:proxmox",
-            "label": "Proxmox"
+            "label": "proxmox"
           },
           {
             "icon": "brand:debian",
-            "label": "Debian"
+            "label": "debian"
           },
           {
             "icon": "brand:docker",
-            "label": "Docker"
+            "label": "docker"
           },
           {
             "icon": "brand:opencode",
-            "label": "OpenCode"
+            "label": "opencode"
           }
         ]
       }
@@ -86,21 +86,15 @@
     "fork": "Fork"
   },
   "stats": {
-    "title": "GitHub activity",
-    "stars": "Stars earned",
-    "contributions": "Contributions this year",
-    "repos": "Public repos",
-    "followers": "Followers",
-    "calendar": "Last 21 days",
+    "title": "github activity",
+    "stars": "stars earned",
+    "contributions": "contributions this year",
+    "repos": "public repos",
+    "followers": "followers",
+    "calendar": "last 21 days",
     "weekdays": "SMTWTFS",
-    "languages": "Languages across my repositories",
+    "languages": "languages across my repositories",
     "showLanguages": true
-  },
-  "streak": {
-    "title": "Streak",
-    "current": "Current streak",
-    "longest": "Longest this year",
-    "days": "days"
   },
   "socials": {
     "items": [
@@ -125,13 +119,13 @@
     "items": [
       {
         "icon": "language",
-        "label": "My website",
+        "label": "my website",
         "url": "https://example.com",
         "style": "filled"
       },
       {
         "icon": "book_2",
-        "label": "All repositories",
+        "label": "all repositories",
         "url": "",
         "style": "tonal"
       }
