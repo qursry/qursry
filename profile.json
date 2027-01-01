@@ -11,17 +11,18 @@
     "socials",
     "about",
     "stats",
-    "streak",
     "wave",
     "stack",
     "projects",
+    "streak",
     "buttons"
   ],
   "hidden": [
-    "buttons"
+    "buttons",
+    "streak"
   ],
   "hero": {
-    "greeting": "hii, i'm",
+    "greeting": "hii, i’m",
     "name": "ary",
     "subtitle": "learning new things..",
     "typing": true,
@@ -38,7 +39,7 @@
     "items": [
       {
         "icon": "person",
-        "label": "i'm 19!!"
+        "label": "i’m 19!!"
       },
       {
         "icon": "school",
@@ -63,10 +64,6 @@
           {
             "icon": "brand:docker",
             "label": "docker"
-          },
-          {
-            "icon": "brand:opencode",
-            "label": "opencode"
           }
         ]
       }
@@ -93,8 +90,14 @@
     "followers": "followers",
     "calendar": "last 21 days",
     "weekdays": "SMTWTFS",
-    "languages": "languages across my repositories",
+    "languages": "Languages across my repositories",
     "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
   },
   "socials": {
     "items": [
@@ -104,28 +107,29 @@
       },
       {
         "icon": "brand:x",
-        "url": "https://x.com/"
+        "url": "https://x.com/qursary"
       },
       {
         "icon": "brand:steam",
-        "url": "https://steamcommunity.com/id/qursary/"
+        "url": "https://steamcommunity.com/id/qursary"
       }
     ],
     "variant": "chip",
     "fill": "outlined",
-    "card": true
+    "card": true,
+    "shape": "pill"
   },
   "buttons": {
     "items": [
       {
         "icon": "language",
-        "label": "my website",
+        "label": "My website",
         "url": "https://example.com",
         "style": "filled"
       },
       {
         "icon": "book_2",
-        "label": "all repositories",
+        "label": "All repositories",
         "url": "",
         "style": "tonal"
       }
